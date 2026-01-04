@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Ascending and Decending for mapped numbers!</h2>
+    <p>This simple web tool is once processed, the numbers are displayed in both ascending and descending order, making
+        it easy to
+        visualize how the array changes after mapping and sorting.</p>
+    <p id="Product value"></p>
+    <button onclick="ascending()"> 👆🏻Ascending order</button>
+    <button onclick="descending()">👇🏻Descending order</button>
+    <script>
+        var numbers = [20, 40, 60, 80 , 100 ,];
+        function myfunction(num) {
+            return num * 30;
+        }
+        var newarray = numbers.map(myfunction);
+        document.getElementById("Product value").innerHTML = newarray;
+        function ascending() {
+            newarray.sort(function (a, b) { return a - b });
+            document.getElementById("Product value").innerHTML = newarray;
+        }
+        function descending() {
+            newarray.sort(function (a, b) { return a - b });
+            document.getElementById("Product value").innerHTML = newarray;
+        }
+    </script>
+</body>
+
+</html>
